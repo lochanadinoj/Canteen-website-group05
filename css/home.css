@@ -9,7 +9,7 @@ body{
     background-color: #f8f9fa;
 }
 header{
-     background-color: #4b2f03;
+     background-color: #800000;
      color: #ffffff;
      padding: 30px;
      display: flex;
@@ -21,6 +21,7 @@ header{
   font-size: 40px;
   font-weight: bold;
   color: #d3b924;
+  margin-top: 5px;
   
 }
 nav ul {
@@ -102,7 +103,15 @@ h2 {
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 24px;
 }
-
+.nav-logo{
+  display: flex;
+  justify-items: center;
+}
+.logo{
+  width: 40px;
+  height: auto;
+  margin: 5px;
+}
 .dish-list {
   background: #ffffff;
   border-radius: 8px;
@@ -151,20 +160,80 @@ th {
   color: #ffffff;
 }
 footer {
-  background-color: #4b2f03;
+  background-color: #800000;
   color: #ecf0f1;
+  display: flex;
   justify-content: space-between;
-  padding: 2rem 1rem;
-  margin-top: 5px;
+  padding: 5% 10%;
+ 
+
 }
 .hr1{
   border-color: #c26412;
   border-radius: 10px;
   
 }
+.contact h3{
+  margin-bottom: 10px;
+}
+
+.contact p{
+  margin-bottom: 15px;
+}
 #footer_row{
    
    color: #d3b924;
 }
+.footer-img{
+  width:100px;
+  
+}
 
+.container {
+  display: flex;
+  align-items: center; /* Vertically centers the text block with the logo */
+  gap: 15px; /* Adds clean spacing between the logo and the text */
+}
 
+.footer-img {
+  width: 100px;
+  height: auto; /* Prevents the image from stretching */
+}
+
+.container-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container-text h3 {
+  margin: 0;
+  padding-bottom: 2px; /* Overrides the 20px padding from 'footer div h3' */
+  color: white;
+  line-height: 1.2;
+}
+
+.container-text h2 {
+  margin: 0;
+  padding-bottom: 0; /* Overrides the 24px padding from your global 'h2' rule */
+  color: white;
+  border: none;
+  line-height: 1;
+  font-size: 2.6rem;
+}
+
+.site-map{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.site-map a{
+  text-decoration: none;
+  color: white;
+
+}
+
+footer div h3{
+   color: #d3b924;
+   padding-bottom: 20px;
+}
