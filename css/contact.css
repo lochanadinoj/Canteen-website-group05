@@ -32,38 +32,38 @@ body {
 /*content section*/
 .content-section{
     padding: 50px;
-    text-align: justify;
-    line-height: 1.6;
-    color: white;
+    max-width: 1200px;
+    margin: 40px auto;
+    width:90%;
 }
 
 .contact-section{
-    background-color: white;
     gap: 40px;
     display: grid;
+    grid-template-columns: 1fr 1fr;
     margin-bottom: 40px;
-    
 }
 
 /*contact info*/
+/*left side*/
 .contact-info{
     display: flex;
-    justify-content: space-around;
+    flex-direction: column;
     margin-bottom: 30px;
-    padding: 30px;
+    padding: 20px;
 }
 
 .contact-info h2{
-    text-align: center;
-    font-size: 30px;
-    margin-bottom: 30px;
+    font-size: 24px;
+    margin-bottom: 15px;
     color: black;
 }
 
 .contact-info p{
-    font-size: 20px;
+    font-size: 18px;
     color: black;
     margin-bottom: 10px;
+    line-height: 1.5;
 }
 
 .contact-details li{
@@ -86,16 +86,82 @@ body {
     margin-bottom: 10px;
 }
 
-.social icons{
+.social-icon{
     display: flex;
+    flex-direction: row;
     gap: 15px;
 }
 
+.insta,
+.fb,
+.google{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
 .social-icons a{
-    color: var(--maroon);
-    font-size: 10px;
+    font-size: 24px;
     text-decoration: none;
 }
+
+/*contact form*/
+/*right side*/
+.contact-form{
+    padding: 30px;
+    background-color: #ccc;
+    border: 1px solid maroon;
+    border-radius: 5px;
+}
+
+.contact-form h2{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.contact-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    
+   
+}
+
+.contact-form input, 
+.contact-form textarea{
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.message{
+    height: 300px;
+}
+
+.contact-form #button{
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: maroon;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    text-transform: uppercase;
+}
+
+.contact-form button:hover{
+    background-color:#5c0000;
+}
+
+
+
 
 
 
