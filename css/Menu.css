@@ -1,0 +1,160 @@
+header {
+    background-color: #800000;
+    color: #ffffff;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+.uni {
+    font-size: 30px;
+    font-weight: bold;
+    color: #d3b924;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+nav ul li {
+    background-color: #90580f;
+    border-radius: 10px;
+    padding: 8px 15px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #e6c185;
+}
+
+h1{
+    color:#d75757;
+}
+/* =================================
+   FOOTER CSS
+================================= */
+
+footer {
+    background-color: #800000;
+    color: #ecf0f1;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 50px 10%;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-img {
+    width: 100px;
+    height: auto;
+}
+
+.container-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.container-text h3 {
+    color: white;
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}
+
+.container-text h2 {
+    color: #d3b924;
+    font-size: 2.6rem;
+    margin: 0;
+    padding: 0;
+    border: none;
+    line-height: 1;
+}
+
+.site-map {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.site-map h3,
+.contact h3 {
+    color: #d3b924;
+    margin-bottom: 10px;
+}
+
+.site-map a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.site-map a:hover {
+    color: #d3b924;
+}
+
+.contact p {
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   RESPONSIVE HEADER & FOOTER
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .uni {
+        font-size: 24px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+}
