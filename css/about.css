@@ -67,7 +67,7 @@ nav a:hover {
 section{padding:3rem 0}
 
 #color{
-    color:#FAA61B;
+    color:#e8cf40;
 }
 
 section h1{
@@ -82,7 +82,8 @@ section h2{
 .lead{
     max-width:60ch;
     margin-bottom:2rem;
-    text-align:left
+    text-align:justify;
+    text-justify:inter-word
 }
 .grid{
     display:grid;
@@ -118,7 +119,7 @@ section h2{
     gap:.75rem;
     padding:3rem 1rem;
     color:#fff;
-    background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),url(images/canteen6.jpg);
+    background-image:linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),url("../images/canteen6.jpg");
     background-size:cover;
     background-position:center;
     opacity:1.5;
