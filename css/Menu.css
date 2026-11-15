@@ -51,6 +51,75 @@ nav a:hover {
     color: #e6c185;
 }
 
+h2{
+    font-family: roboto;
+    
+}
+
+
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px; 
+}
+
+
+main > div:first-child,
+main > h2 {
+    width: 100%;
+}
+
+
+.MENU1, .MENU2, .MENU3 {
+    width: 350px; /* Box ekaka width eka */
+    background-color: #ffffff;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px !important;
+}
+
+
+.MENU1 img, .MENU2 img, .MENU3 img {
+    width: 100% !important;
+    height: 200px !important;
+    object-fit: cover;
+    padding: 0 !important;
+    border-radius: 8px;
+}
+
+/* Breakfast, Lunch & Dinner, Beverages kiyana title tika madata ganna */
+.MENU1 b, .MENU2 b, .MENU3 b {
+    font-size: 20px;
+    color: rgb(143, 0, 0);
+    text-align: center;
+    margin: 15px 0 10px 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+.menu-table1, .menu-table2 {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Roboto', sans-serif;
+}
+
+.menu-table1 td, .menu-table2 td {
+    padding: 8px 5px;
+    border-bottom: 1px solid #eee;
+}
+
+
+.menu-table1 td:last-child, .menu-table2 td:last-child {
+    text-align: right;
+    font-weight: bold;
+}
+
+
+
+
 
 /* =================================
    FOOTER CSS
