@@ -1,7 +1,11 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 /* =================================
-   HEADER CSS
+   HEADER
 ================================= */
-
 header {
     background-color: #800000;
     color: #ffffff;
@@ -54,7 +58,6 @@ nav a {
 nav a:hover {
     color: #e6c185;
 }
-
 
 /* =================================
    FOOTER CSS
